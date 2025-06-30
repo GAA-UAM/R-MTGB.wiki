@@ -2,7 +2,7 @@ Welcome to the documentation hub for our Robust-Multi-Task Gradient Boosting fra
 
 # Table of Contents
 
-- [Data Generation](./Data-Generation.md)
-- [Model Training](./Model-Training.md)
-- [Related Classes](./Related_Pages.md)
-- [Dataset Structure](./Dataset_Structure.md)
+- [Data Generation](./Data-Generation)
+- [Model Training](./Model-Training)
+- [Related Classes](./Related_Pages)
+- [Dataset Structure](./Dataset_Structure)
