@@ -4,5 +4,4 @@ Welcome to the documentation hub for our Robust-Multi-Task Gradient Boosting fra
 
 - [Data Generation](./Data-Generation)
 - [Model Training](./Model-Training)
-- [Related Classes](./Related_Pages)
-- [Dataset Structure](./Dataset_Structure)
+- [Loss Functions Module Documentation](./Loss-Functions-Module-Documentation)
