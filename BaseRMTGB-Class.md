@@ -1,6 +1,6 @@
 ## Overview
 
-**BaseRMTGB** (Base Robust Multi-Task Gradient Boosting (R-MTG)) is a base class designed to support R-MTGB models. It incorporates a novel three-stage training procedure to distinguish and optimize for shared, outliers and non-outliers, and task-specific components of the learning process. 
+**BaseRMTGB** (Base Robust-Multi-Task Gradient Boosting (R-MTGB)) is a base class designed to support R-MTGB models. It incorporates a novel three-stage training procedure to distinguish and optimize for shared, outliers, non-outliers, and task-specific components of the learning process. 
 
 ---
 
