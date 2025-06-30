@@ -28,8 +28,8 @@ It supports splitting features and task information, loading datasets, training 
 
 1. Load train and test datasets from CSV files.  
 2. Preprocess datasets to separate features, targets, and tasks.  
-3. Instantiate and fit `MTGBRegressor` using combined feature and task info.  
-4. Predict on test data and calculate mean squared error.
+3. Instantiate and fit `RMTGBRegressor` using combined feature and task info.  
+4. Predict on test data and calculate the mean squared error.
 
 ```python
 from sklearn.metrics import mean_squared_error
