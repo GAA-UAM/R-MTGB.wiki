@@ -76,7 +76,7 @@ n_iter_2nd = 50
 n_iter_3rd = 10
 learning_rate = 1.0
 
-model_mt = RMTGBRegressor(
+model = RMTGBRegressor(
     max_depth=1,
     n_iter_1st=n_iter_1st,
     n_iter_2nd=n_iter_2nd,
@@ -87,9 +87,9 @@ model_mt = RMTGBRegressor(
     random_state=1,
 )
 
-model_mt.fit(np.column_stack((x_train, task_train)), y_train, task_info=-1)
-pred_mt = model_mt.predict(np.column_stack((x_test, task_test)))
+model.fit(np.column_stack((x_train, task_train)), y_train, task_info=-1)
+prediction = model_mt.predict(np.column_stack((x_test, task_test)))
 
-print("Proposed model MSE:", mean_squared_error(pred_mt, y_test))
+print("Proposed model MSE:", mean_squared_error(prediction, y_test))
 
 ```
