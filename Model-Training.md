@@ -1,5 +1,5 @@
 # Overview
-This script demonstrates training and evaluation of a Robust multi-task gradient boosting model (R-MTGB) on synthetic datasets.
+This script demonstrates training and evaluation of a Robust multi-task gradient boosting model (R-MTGB).
 
 It supports splitting features and task information, loading datasets, training the model with custom hyperparameters, and evaluating prediction performance using mean squared error (MSE).
 
